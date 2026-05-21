@@ -1,0 +1,35 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# macOS
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# IDE / Editor files
+.vscode
+.idea
+
+# Build output
+dist
+build
+coverage
+
+# Temporary files
+tmp
+temp
